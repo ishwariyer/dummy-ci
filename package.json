@@ -1,0 +1,19 @@
+{
+  "name": "dummy-ci",
+  "version": "1.0.0",
+  "description": "Dummy project to test an approval-gated GitHub CI pipeline (lint + build + Playwright).",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "build": "node build.js",
+    "serve": "node server.js",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@playwright/test": "^1.47.0",
+    "esbuild": "^0.23.0",
+    "eslint": "^9.9.0",
+    "globals": "^15.9.0"
+  }
+}

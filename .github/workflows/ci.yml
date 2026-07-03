@@ -1,0 +1,15 @@
+name: CI
+
+# Runs the checks only after a PR review is submitted as an approval.
+on:
+  pull_request_review:
+    types: [submitted]
+
+jobs:
+  checks:
+    if: ${{ github.event.review.state == 'approved' }}
+    # Same-repo reference. If you move the reusable workflow to a shared
+    # repo, change this to: your-org/ci-workflows/.github/workflows/reusable-pr-checks.yml@main
+    uses: ./.github/workflows/reusable-pr-checks.yml
+    with:
+      node-version: '20'
