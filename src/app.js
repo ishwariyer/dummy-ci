@@ -9,7 +9,7 @@ export function createCounter(initial = 0) {
     get() {
       return value;
     },
-  };::
+  };
 }
 
 export function mount(root) {
